@@ -1,4 +1,4 @@
-MESSAGE = "Pipeline is working! Student: Syed Ali Talha Ahmed | Roll No: SE-241081"
+MESSAGE = "Pipeline is working!"
 
 def get_message():
     return MESSAGE
